@@ -8,11 +8,11 @@ cooking it limp like everything else in the bowl.
 
 import os
 
-HERO = "a handful of chopped kimchi and a splash of its brine"
+HERO = "chopped kimchi and a splash of its brine"
 ACTION = "Fold {hero} through the hot noodles off the heat"
 PAYOFF = (
-    "so every bite crunches while sour, fermented heat slices "
-    "through the rich broth like a chef's final squeeze of acid."
+    "so the crunch survives while sour heat cuts the rich "
+    "broth like a chef's finishing acid."
 )
 
 ENTRY = (ACTION.format(hero=HERO) + ", " + PAYOFF)
